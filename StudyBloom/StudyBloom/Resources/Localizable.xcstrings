@@ -1,0 +1,1286 @@
+{
+  "sourceLanguage": "vi",
+  "strings": {
+    "%@ – %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ – %@"
+          }
+        }
+      }
+    },
+    "Biểu tượng": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Icon"
+          }
+        }
+      }
+    },
+    "Biểu tượng không hợp lệ.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invalid icon."
+          }
+        }
+      }
+    },
+    "Bút và giấy mặc định": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Default pen and paper"
+          }
+        }
+      }
+    },
+    "Bơ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Butter"
+          }
+        }
+      }
+    },
+    "Bạc hà": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mint"
+          }
+        }
+      }
+    },
+    "Bảng Kanban với kéo thả, danh sách kiểm tra, hạn chót và nhắc nhở.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kanban board with drag and drop, checklists, due dates and reminders."
+          }
+        }
+      }
+    },
+    "Bầu trời": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sky"
+          }
+        }
+      }
+    },
+    "Bộ lọc": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filter"
+          }
+        }
+      }
+    },
+    "Chuyển dữ liệu liên quan sang": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Move related items to"
+          }
+        }
+      }
+    },
+    "Chào buổi chiều": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good afternoon"
+          }
+        }
+      }
+    },
+    "Chào buổi sáng": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good morning"
+          }
+        }
+      }
+    },
+    "Chào buổi tối": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good evening"
+          }
+        }
+      }
+    },
+    "Chưa có công việc": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No tasks yet"
+          }
+        }
+      }
+    },
+    "Chưa có ghi chú hay tài liệu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No notes or documents yet"
+          }
+        }
+      }
+    },
+    "Chưa có lịch": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No schedule yet"
+          }
+        }
+      }
+    },
+    "Chưa có môn học": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No subjects yet"
+          }
+        }
+      }
+    },
+    "Chưa có môn học lưu trữ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No archived subjects"
+          }
+        }
+      }
+    },
+    "Chưa có sổ ghi chú": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No notebooks yet"
+          }
+        }
+      }
+    },
+    "Chưa có trong bản này": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not in this version yet"
+          }
+        }
+      }
+    },
+    "Chưa có tài liệu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No documents yet"
+          }
+        }
+      }
+    },
+    "Chọn lịch Outlook/Google": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose Outlook/Google calendars"
+          }
+        }
+      }
+    },
+    "Chủ đề áp dụng ngay cho toàn bộ ứng dụng. Chế độ tối dùng nền trung tính và giữ màu nhấn.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The theme applies to the whole app immediately. Dark mode uses neutral backgrounds and keeps the accent color."
+          }
+        }
+      }
+    },
+    "Cài đặt": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "Công việc": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasks"
+          }
+        }
+      }
+    },
+    "Công việc có hạn trong 7 ngày tới hoặc đã quá hạn sẽ hiện ở đây.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasks due in the next 7 days or overdue appear here."
+          }
+        }
+      }
+    },
+    "Công việc mới": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Task"
+          }
+        }
+      }
+    },
+    "Cả ngày": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All day"
+          }
+        }
+      }
+    },
+    "Dung lượng đang dùng": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Storage used"
+          }
+        }
+      }
+    },
+    "Dâu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strawberry"
+          }
+        }
+      }
+    },
+    "Dùng để xác định “hôm nay”, hạn chót theo ngày và lịch tuần.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to decide “today”, date-only due dates and weekly views."
+          }
+        }
+      }
+    },
+    "Ghi chú": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notes"
+          }
+        }
+      }
+    },
+    "Ghi chú mới": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Note"
+          }
+        }
+      }
+    },
+    "Ghi chú, tài liệu và công việc không bao giờ được tải lên tự động.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notes, documents and tasks are never uploaded automatically."
+          }
+        }
+      }
+    },
+    "Giai đoạn %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phase %lld"
+          }
+        }
+      }
+    },
+    "Giao diện": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appearance"
+          }
+        }
+      }
+    },
+    "Giới thiệu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About"
+          }
+        }
+      }
+    },
+    "Gần đây": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recent"
+          }
+        }
+      }
+    },
+    "Gợi ý: nếu chỉ muốn ẩn môn học, hãy dùng Lưu trữ.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tip: to just hide a subject, use Archive instead."
+          }
+        }
+      }
+    },
+    "Huỷ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "Hôm nay chưa có lịch": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing scheduled today"
+          }
+        }
+      }
+    },
+    "Kanban và danh sách công việc sẽ có ở giai đoạn 4.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kanban and task lists arrive in phase 4."
+          }
+        }
+      }
+    },
+    "Khôi phục": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore"
+          }
+        }
+      }
+    },
+    "Không có tài khoản, máy chủ hay phân tích sử dụng.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No accounts, servers or usage analytics."
+          }
+        }
+      }
+    },
+    "Không có việc sắp đến hạn": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing due soon"
+          }
+        }
+      }
+    },
+    "Không mở được dữ liệu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t open your data"
+          }
+        }
+      }
+    },
+    "Không thuộc môn nào": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No subject"
+          }
+        }
+      }
+    },
+    "Không thực hiện được": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t complete the action"
+          }
+        }
+      }
+    },
+    "Không tìm thấy môn học": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No matching subjects"
+          }
+        }
+      }
+    },
+    "Lưu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save"
+          }
+        }
+      }
+    },
+    "Lưu trữ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archive"
+          }
+        }
+      }
+    },
+    "Lịch": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calendar"
+          }
+        }
+      }
+    },
+    "Lịch cá nhân và lịch Outlook/Google đã thêm trong Cài đặt iPad, xem theo tháng, tuần, ngày.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personal events and Outlook/Google calendars added in iPad Settings, with month, week and day views."
+          }
+        }
+      }
+    },
+    "Lịch hôm nay": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today’s schedule"
+          }
+        }
+      }
+    },
+    "Matcha": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Matcha"
+          }
+        }
+      }
+    },
+    "Màu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Color"
+          }
+        }
+      }
+    },
+    "Màu không hợp lệ.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invalid color."
+          }
+        }
+      }
+    },
+    "Màu tuỳ chỉnh": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Custom color"
+          }
+        }
+      }
+    },
+    "Mô tả (không bắt buộc)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Description (optional)"
+          }
+        }
+      }
+    },
+    "Mô tả tối đa %lld ký tự.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Description can be at most %lld characters."
+          }
+        }
+      }
+    },
+    "Môn học": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subjects"
+          }
+        }
+      }
+    },
+    "Môn học giúp gom ghi chú, tài liệu, công việc và lịch theo từng chủ đề.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subjects group notes, documents, tasks and schedule by topic."
+          }
+        }
+      }
+    },
+    "Môn học mới": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Subject"
+          }
+        }
+      }
+    },
+    "Môn học đã lưu trữ vẫn giữ nguyên ghi chú, tài liệu và công việc.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archived subjects keep their notes, documents and tasks."
+          }
+        }
+      }
+    },
+    "Môn học được chọn để chuyển dữ liệu không tồn tại.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The subject chosen to receive the items no longer exists."
+          }
+        }
+      }
+    },
+    "Môn học “%@” sẽ bị xoá vĩnh viễn. Ghi chú, tài liệu, công việc và sự kiện sẽ KHÔNG bị xoá.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The subject “%@” will be permanently deleted. Notes, documents, tasks and events will NOT be deleted."
+          }
+        }
+      }
+    },
+    "Múi giờ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Time zone"
+          }
+        }
+      }
+    },
+    "Mặc định": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Default"
+          }
+        }
+      }
+    },
+    "Mặc định tiếng Việt; có tiếng Anh. iPadOS cho phép chọn ngôn ngữ riêng cho từng ứng dụng.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vietnamese by default; English is available. iPadOS lets you choose a language per app."
+          }
+        }
+      }
+    },
+    "Mọi dữ liệu nằm trên iPad này. Gỡ ứng dụng sẽ xoá dữ liệu; hãy sao lưu trước (giai đoạn 6).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All data stays on this iPad. Deleting the app deletes the data; back up first (phase 6)."
+          }
+        }
+      }
+    },
+    "Mục": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Section"
+          }
+        }
+      }
+    },
+    "Nguồn lịch": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calendar sources"
+          }
+        }
+      }
+    },
+    "Ngôn ngữ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language"
+          }
+        }
+      }
+    },
+    "Ngôn ngữ hiện tại": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current language"
+          }
+        }
+      }
+    },
+    "Ngọc": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jade"
+          }
+        }
+      }
+    },
+    "Nhập PDF": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import PDF"
+          }
+        }
+      }
+    },
+    "Nhập PDF và ảnh từ Tệp (kể cả Google Drive), viết tay trên từng trang PDF và xuất bản sao có chú thích.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import PDFs and images from Files (including Google Drive), write on each PDF page and export an annotated copy."
+          }
+        }
+      }
+    },
+    "Nhập PDF/ảnh và chú thích sẽ có ở giai đoạn 3.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF/image import and annotation arrive in phase 3."
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Oải hương": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lavender"
+          }
+        }
+      }
+    },
+    "Phiên bản": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version"
+          }
+        }
+      }
+    },
+    "Quyền riêng tư": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy"
+          }
+        }
+      }
+    },
+    "Quá hạn": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Overdue"
+          }
+        }
+      }
+    },
+    "Sao lưu và khôi phục": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backup and restore"
+          }
+        }
+      }
+    },
+    "StudyBloom": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StudyBloom"
+          }
+        }
+      }
+    },
+    "StudyBloom không xoá hay ghi đè dữ liệu của bạn. Hãy thử mở lại ứng dụng. Nếu lỗi vẫn còn, đừng gỡ cài đặt ứng dụng (gỡ sẽ xoá dữ liệu); hãy ghi lại thông báo dưới đây.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StudyBloom has not deleted or overwritten your data. Try reopening the app. If the error persists, don’t delete the app (that deletes your data); note the message below."
+          }
+        }
+      }
+    },
+    "Sắp đến hạn": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Due soon"
+          }
+        }
+      }
+    },
+    "Sẽ có ở giai đoạn %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Available in phase %lld"
+          }
+        }
+      }
+    },
+    "Sổ ghi chú": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notebooks"
+          }
+        }
+      }
+    },
+    "Sổ ghi chú (giai đoạn 2) và tài liệu nhập vào (giai đoạn 3) bạn mở gần đây sẽ hiện ở đây.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notebooks (phase 2) and imported documents (phase 3) you opened recently appear here."
+          }
+        }
+      }
+    },
+    "Sửa": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit"
+          }
+        }
+      }
+    },
+    "Sửa môn học": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit Subject"
+          }
+        }
+      }
+    },
+    "Sữa dâu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strawberry Milk"
+          }
+        }
+      }
+    },
+    "Sự kiện": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Events"
+          }
+        }
+      }
+    },
+    "Sự kiện cá nhân và lịch họp từ Outlook/Google sẽ hiện ở đây (giai đoạn 5).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personal events and meetings from Outlook/Google appear here (phase 5)."
+          }
+        }
+      }
+    },
+    "Sự kiện và lịch họp sẽ có ở giai đoạn 5.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Events and meetings arrive in phase 5."
+          }
+        }
+      }
+    },
+    "Tay phải": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Right hand"
+          }
+        }
+      }
+    },
+    "Tay thuận": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Handedness"
+          }
+        }
+      }
+    },
+    "Tay trái": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Left hand"
+          }
+        }
+      }
+    },
+    "Thư viện": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Library"
+          }
+        }
+      }
+    },
+    "Thời gian": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date & time"
+          }
+        }
+      }
+    },
+    "Thứ Hai": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monday"
+          }
+        }
+      }
+    },
+    "Thử từ khoá khác.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try a different search."
+          }
+        }
+      }
+    },
+    "Trang chủ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Home"
+          }
+        }
+      }
+    },
+    "Trình viết tay với Apple Pencil sẽ có ở giai đoạn 2.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Apple Pencil handwriting editor arrives in phase 2."
+          }
+        }
+      }
+    },
+    "Tuần bắt đầu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Week starts on"
+          }
+        }
+      }
+    },
+    "Tài liệu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents"
+          }
+        }
+      }
+    },
+    "Tên môn học": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subject name"
+          }
+        }
+      }
+    },
+    "Tên môn học không được để trống.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subject name can’t be empty."
+          }
+        }
+      }
+    },
+    "Tên môn học tối đa %lld ký tự.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subject name can be at most %lld characters."
+          }
+        }
+      }
+    },
+    "Tìm môn học": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search subjects"
+          }
+        }
+      }
+    },
+    "Tìm múi giờ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search time zones"
+          }
+        }
+      }
+    },
+    "Tạo môn học": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create Subject"
+          }
+        }
+      }
+    },
+    "Tạo môn học đầu tiên để sắp xếp ghi chú, tài liệu, công việc và lịch.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create your first subject to organize notes, documents, tasks and schedule."
+          }
+        }
+      }
+    },
+    "Tử đinh hương": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lilac"
+          }
+        }
+      }
+    },
+    "Viết tay": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Handwriting"
+          }
+        }
+      }
+    },
+    "Việt quất": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blueberry"
+          }
+        }
+      }
+    },
+    "Vị trí thanh công cụ nổi trong trình viết tay sẽ theo tay thuận (giai đoạn 2).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The floating editor toolbar will follow your handedness (phase 2)."
+          }
+        }
+      }
+    },
+    "Xem tất cả": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See all"
+          }
+        }
+      }
+    },
+    "Xoá": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete"
+          }
+        }
+      }
+    },
+    "Xoá môn học": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete Subject"
+          }
+        }
+      }
+    },
+    "Xoá vĩnh viễn…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete permanently…"
+          }
+        }
+      }
+    },
+    "Đang chọn": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selected"
+          }
+        }
+      }
+    },
+    "Đang học": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Active"
+          }
+        }
+      }
+    },
+    "Đào": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peach"
+          }
+        }
+      }
+    },
+    "Đã có môn học đang dùng tên này.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An active subject already uses this name."
+          }
+        }
+      }
+    },
+    "Đã lưu trữ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archived"
+          }
+        }
+      }
+    },
+    "Đổi ngôn ngữ trong Cài đặt iPad": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change language in iPad Settings"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,60 @@
+# Fallback ONLY. The committed StudyBloom.xcodeproj is the primary project.
+# If Xcode cannot open the hand-written project, regenerate it with:
+#   brew install xcodegen && xcodegen generate
+# (XcodeGen is a build-time tool, not an app dependency.)
+name: StudyBloom
+options:
+  bundleIdPrefix: dev.studybloom
+  deploymentTarget:
+    iOS: "18.0"
+  developmentLanguage: vi
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "2"
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+targets:
+  StudyBloom:
+    type: application
+    platform: iOS
+    sources: [StudyBloom]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.studybloom.StudyBloom
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: StudyBloom
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        MARKETING_VERSION: 0.1.0
+        CURRENT_PROJECT_VERSION: 1
+        CODE_SIGN_STYLE: Automatic
+  StudyBloomTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [StudyBloomTests]
+    dependencies:
+      - target: StudyBloom
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+  StudyBloomUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [StudyBloomUITests]
+    dependencies:
+      - target: StudyBloom
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  StudyBloom:
+    build:
+      targets:
+        StudyBloom: all
+    test:
+      targets: [StudyBloomTests, StudyBloomUITests]
