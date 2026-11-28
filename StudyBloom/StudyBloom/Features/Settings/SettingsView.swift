@@ -72,6 +72,21 @@ struct SettingsView: View {
             }
 
             Section {
+                LaterPhaseRow(title: "Mục tiêu JLPT và mục tiêu hằng ngày", phase: 7)
+                LaterPhaseRow(title: "Nhắc ôn tập hằng ngày", phase: 7)
+            } header: {
+                Text("Học tiếng Nhật")
+            }
+
+            Section {
+                LaterPhaseRow(title: "Kết nối Google Classroom (chỉ đọc)", phase: 9)
+            } header: {
+                Text("Tài khoản bên ngoài")
+            } footer: {
+                Text("Đăng nhập Google chỉ dùng để đọc lớp học của bạn; StudyBloom không có tài khoản riêng và không bao giờ nộp bài hay sửa dữ liệu trên Classroom.")
+            }
+
+            Section {
                 LabeledContent("Dung lượng đang dùng") {
                     if let storageBytes {
                         Text(storageBytes.formatted(.byteCount(style: .file))).foregroundStyle(theme.secondary)
@@ -87,7 +102,7 @@ struct SettingsView: View {
             }
 
             Section {
-                Label("Không có tài khoản, máy chủ hay phân tích sử dụng.", systemImage: "lock.shield")
+                Label("Không có tài khoản StudyBloom, máy chủ hay phân tích sử dụng.", systemImage: "lock.shield")
                 Label("Ghi chú, tài liệu và công việc không bao giờ được tải lên tự động.", systemImage: "icloud.slash")
             } header: {
                 Text("Quyền riêng tư")

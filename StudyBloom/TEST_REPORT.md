@@ -1,6 +1,28 @@
 # Test report
 
-## Phase 1 — 2026-11-28
+## Phase 1 — v2 update — 2026-11-28 (second session)
+
+### Changes under test
+- Navigation now has 8 sections (Japanese Learning, Online Courses added) and ⌘1…⌘8.
+- Settings gained disabled rows for Japanese goals/review reminder (phase 7) and Google Classroom (phase 9); privacy wording updated.
+- New `NavigationTests` (3 unit tests); UI sidebar test covers all 8 sections.
+
+### Environment
+Same as below: Linux container, no macOS/Xcode/Swift, no Mac attached (checked again this session). **Nothing was compiled or run.**
+
+### Verified here
+| Check | Result |
+|---|---|
+| `Localizable.xcstrings` valid JSON, 137 keys, all translated to English | Pass |
+| Every non-ASCII string literal used in UI code has a catalog key (script); only preview seed data, a comment and a non-localized time range are outside the catalog, by design | Pass |
+| `project.pbxproj` unchanged (synchronized folders pick up `NavigationTests.swift` automatically) | n/a |
+
+### Gate status
+Phase 1 gate (**build + persistence tests pass**) still **not met**. Totals now: 44 unit tests, 3 UI tests, none run.
+
+---
+
+## Phase 1 — 2026-11-28 (first session)
 
 ### Environment actually used
 - Linux container (Ubuntu 24.04, x86_64). **No macOS, no Xcode, no Swift compiler, no simulator, no iPad.**
@@ -33,6 +55,7 @@ Replace the simulator name with one printed by `simctl` (any iPad running iPadOS
 
 ### Test inventory
 Unit (`StudyBloomTests`):
+- `NavigationTests` — sidebar order matches spec v2, ⌘1…⌘8 unique, stable raw values (added in v2 update).
 - `LocalDateTests` — strict ISO parsing, invalid dates, leap years, day arithmetic, Codable as string, local day depends on time zone.
 - `AppCalendarTests` — default/fallback zone, Monday week start, 23-hour DST day, greeting day part.
 - `DueDateRulesTests` — date-only overdue only after local day ends, time-zone dependence, timed overdue, Done never overdue, stored-field mapping, completedAt transitions.
@@ -46,9 +69,14 @@ Unit (`StudyBloomTests`):
 - `SettingsStoreTests` — defaults, persistence, invalid time zone ignored, corrupt stored values fall back.
 
 UI (`StudyBloomUITests`, in-memory store via `-ui-testing`):
-- Sidebar reaches all six sections.
+- Sidebar reaches all eight sections (v2).
 - Create a subject from Home; it appears in Subjects.
 - Save is disabled for an empty name.
 
 ### Phase 1 gate (spec §6: "build and persistence tests pass")
 **Not yet met** — blocked only on running the commands above on macOS. Do not start Phase 2 until this section records a passing run.
+
+## Planned tests for v2 learning phases (not written yet)
+- **Phase 7**: Japanese normalization (NFC, width, kana folding for search keys, original surface preserved); duplicate suggestion vs distinct senses; CSV import/export round-trip with Japanese/Vietnamese UTF-8, BOM, quotes, newlines, mapping errors; SRS fixed-clock transitions for every rating/stage, next-due across time-zone/day boundaries and DST, skipped days, idempotent duplicate taps, relaunch; progress definitions (words learned, streak) with zero-data new user; v1→vN migration keeps all Phase 1–6 records; Mazii link builder never calls a network API.
+- **Phase 8**: dataset manifest checksum and licence fields; path order/count (学 = 8 strokes, Japanese variant); parser rejects non-allowlisted SVG content; practice ink coordinates stable after rotation/reopen; worksheet PDF page count/layout; missing-character state; physical-stylus checklist.
+- **Phase 9**: Classroom mapping from recorded *real* responses captured with consent (never invented); pagination merge; two syncs → no duplicate tasks/materials; partial failure/403/offline never deletes; UTC timed vs date-only deadlines; reminder scheduling/rescheduling/cancel on submission; local Done does not change remote state; revoked/expired auth; progress denominators; real student account end-to-end (otherwise recorded as **unverified**).

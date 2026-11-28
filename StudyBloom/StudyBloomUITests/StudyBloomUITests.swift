@@ -12,8 +12,8 @@ final class StudyBloomUITests: XCTestCase {
         app.launch()
     }
 
-    func testSidebarNavigatesToEverySection() {
-        for id in ["home", "subjects", "library", "calendar", "tasks", "settings"] {
+    func testSidebarNavigatesToAllEightSections() {
+        for id in ["home", "subjects", "library", "calendar", "tasks", "japanese", "courses", "settings"] {
             let item = app.buttons["sidebar.\(id)"].firstMatch.exists ? app.buttons["sidebar.\(id)"].firstMatch : app.cells["sidebar.\(id)"].firstMatch
             XCTAssertTrue(item.waitForExistence(timeout: 5), "missing sidebar item \(id)")
             item.tap()

@@ -1,8 +1,8 @@
 # StudyBloom
 
-A personal, offline-first study workspace for iPad (handwritten notebooks, PDF library, calendar and Kanban tasks). Native Swift/SwiftUI with SwiftData, PencilKit, PDFKit and EventKit. No account, no server, no analytics. UI language: Vietnamese (default) and English.
+A personal, offline-first study workspace for iPad: handwritten notebooks, PDF library, calendar, Kanban tasks, Japanese learning (vocabulary, Kanji stroke practice, spaced repetition) and online courses (manual + read-only Google Classroom). Native Swift/SwiftUI with SwiftData, PencilKit, PDFKit and EventKit. No account, no server, no analytics. UI language: Vietnamese (default) and English.
 
-> **Status: Phase 1 of 6 (Foundation).** Works today: navigation, themes, Subjects (create/edit/archive/delete/search), the Home dashboard from real local data, and Settings. Notes (Phase 2), Library/PDF (3), Tasks (4), Calendar (5) and Backup (6) are not built yet; the app labels them with their phase.
+> **Status: Phase 1 of 11 (Foundation), updated to spec v2.** Works today: navigation (8 sections), themes, Subjects (create/edit/archive/delete/search), the Home dashboard from real local data, and Settings. Notes (Phase 2), Library/PDF (3), Tasks (4), Calendar (5), Backup (6), Japanese vocabulary & review (7), Kanji Studio (8) and Online Courses / Google Classroom (9) are not built yet; the app labels each with its phase.
 >
 > **The Phase 1 source has not been compiled yet**: it was written without access to a Mac. See `TEST_REPORT.md`.
 
@@ -57,6 +57,9 @@ Everything is local. Nothing is uploaded. Backup/restore to a file (Files, iClou
 - **Google Drive files (Phase 3):** install Google Drive, then in the Files app ▸ ⋯ ▸ Edit, enable Google Drive. StudyBloom imports a *copy* of the files you pick.
 - **Outlook / Google Calendar (Phase 5):** add the accounts in iPad Settings ▸ Calendar ▸ Calendar Accounts (path may vary), then choose calendars inside StudyBloom. StudyBloom reads them (read-only) via EventKit and asks for calendar access only at that point. Company policies may block calendar sync.
 - **Reminders (Phase 4):** notification permission is requested only when you enable a reminder.
+- **Mazii (Phase 7):** StudyBloom opens mazii.net in the browser for lookups and lets you save words you enter yourself. Mazii has no verified public API, so there are no automatic in-app dictionary results.
+- **Kanji stroke order (Phase 8):** uses KanjiVG data (© Ulrich Apel, CC BY-SA 3.0), bundled offline with attribution.
+- **Google Classroom (Phase 9), owner setup required:** create a Google Cloud project, enable the Classroom API, configure the OAuth consent screen (add yourself as a test user while unverified) and create an **iOS OAuth client** for the app's final bundle ID. Access is read-only; StudyBloom never submits work. Your school's Google Workspace admin may block third-party apps — manual courses keep working regardless.
 
 ## Project layout
 ```
@@ -68,7 +71,7 @@ StudyBloom/
   Core/Models/            SwiftData SchemaV1 + migration plan
   Core/Persistence/       container factory, repositories
   Core/Services/          settings store
-  Features/{Home,Subjects,Settings,Shared}/
+  Features/{Home,Subjects,Settings,Shared}/   (JapaneseLearning, KanjiStudio, Review, OnlineCourses… added in their phases)
   Resources/              assets, Localizable.xcstrings
 StudyBloomTests/          unit + persistence tests
 StudyBloomUITests/        UI tests (in-memory store)
@@ -76,7 +79,7 @@ StudyBloomUITests/        UI tests (in-memory store)
 
 ## Known limitations (Phase 1)
 - Not yet compiled or run (see `TEST_REPORT.md`).
-- No handwriting, PDF, tasks UI, calendar or backup yet.
+- No handwriting, PDF, tasks UI, calendar, backup, Japanese learning or online courses yet.
 - Language switching is via iPad Settings only.
 - App icon is a simple generated placeholder.
 

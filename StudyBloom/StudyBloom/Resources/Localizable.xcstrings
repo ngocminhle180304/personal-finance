@@ -1,16 +1,6 @@
 {
   "sourceLanguage": "vi",
   "strings": {
-    "%@ – %@": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@ – %@"
-          }
-        }
-      }
-    },
     "Biểu tượng": {
       "localizations": {
         "en": {
@@ -411,12 +401,42 @@
         }
       }
     },
+    "Học tiếng Nhật": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Japanese learning"
+          }
+        }
+      }
+    },
     "Kanban và danh sách công việc sẽ có ở giai đoạn 4.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Kanban and task lists arrive in phase 4."
+          }
+        }
+      }
+    },
+    "Khoá học": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Courses"
+          }
+        }
+      }
+    },
+    "Khoá học tự quản lý và kết nối Google Classroom chỉ đọc: bài tập, hạn nộp, tài liệu và tiến độ.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Self-managed courses and a read-only Google Classroom connection: assignments, deadlines, materials and progress."
           }
         }
       }
@@ -431,12 +451,12 @@
         }
       }
     },
-    "Không có tài khoản, máy chủ hay phân tích sử dụng.": {
+    "Không có tài khoản StudyBloom, máy chủ hay phân tích sử dụng.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "No accounts, servers or usage analytics."
+            "value": "No StudyBloom account, servers or usage analytics."
           }
         }
       }
@@ -487,6 +507,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "No matching subjects"
+          }
+        }
+      }
+    },
+    "Kết nối Google Classroom (chỉ đọc)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect Google Classroom (read-only)"
           }
         }
       }
@@ -711,6 +741,16 @@
         }
       }
     },
+    "Mục tiêu JLPT và mục tiêu hằng ngày": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JLPT target and daily goals"
+          }
+        }
+      }
+    },
     "Nguồn lịch": {
       "localizations": {
         "en": {
@@ -777,6 +817,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "PDF/image import and annotation arrive in phase 3."
+          }
+        }
+      }
+    },
+    "Nhắc ôn tập hằng ngày": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daily review reminder"
           }
         }
       }
@@ -897,6 +947,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Notebooks (phase 2) and imported documents (phase 3) you opened recently appear here."
+          }
+        }
+      }
+    },
+    "Sổ từ vựng cá nhân, tra từ qua Mazii, ôn tập ngắt quãng và mục tiêu JLPT. Luyện viết Kanji theo thứ tự nét ở giai đoạn 8.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personal vocabulary notebook, Mazii lookup, spaced-repetition review and JLPT goals. Kanji stroke-order practice arrives in phase 8."
           }
         }
       }
@@ -1031,6 +1091,16 @@
         }
       }
     },
+    "Tiếng Nhật": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Japanese"
+          }
+        }
+      }
+    },
     "Trang chủ": {
       "localizations": {
         "en": {
@@ -1057,6 +1127,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Week starts on"
+          }
+        }
+      }
+    },
+    "Tài khoản bên ngoài": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "External accounts"
           }
         }
       }
@@ -1267,6 +1347,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Archived"
+          }
+        }
+      }
+    },
+    "Đăng nhập Google chỉ dùng để đọc lớp học của bạn; StudyBloom không có tài khoản riêng và không bao giờ nộp bài hay sửa dữ liệu trên Classroom.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google sign-in is only used to read your classes; StudyBloom has no account of its own and never submits work or changes anything in Classroom."
           }
         }
       }

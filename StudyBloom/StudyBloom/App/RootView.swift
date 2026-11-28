@@ -8,6 +8,8 @@ enum AppSection: String, CaseIterable, Identifiable, Hashable {
     case library
     case calendar
     case tasks
+    case japanese
+    case courses
     case settings
 
     var id: String { rawValue }
@@ -19,6 +21,8 @@ enum AppSection: String, CaseIterable, Identifiable, Hashable {
         case .library: return "Thư viện"
         case .calendar: return "Lịch"
         case .tasks: return "Công việc"
+        case .japanese: return "Tiếng Nhật"
+        case .courses: return "Khoá học"
         case .settings: return "Cài đặt"
         }
     }
@@ -30,11 +34,13 @@ enum AppSection: String, CaseIterable, Identifiable, Hashable {
         case .library: return "doc.on.doc"
         case .calendar: return "calendar"
         case .tasks: return "checklist"
+        case .japanese: return "character.book.closed.ja"
+        case .courses: return "graduationcap"
         case .settings: return "gearshape"
         }
     }
 
-    /// ⌘1…⌘6 keyboard shortcuts.
+    /// ⌘1…⌘8 keyboard shortcuts (sidebar order).
     var shortcut: KeyEquivalent {
         KeyEquivalent(Character(String((AppSection.allCases.firstIndex(of: self) ?? 0) + 1)))
     }
@@ -95,12 +101,22 @@ struct RootView: View {
                 section: .tasks, phase: 4,
                 message: "Bảng Kanban với kéo thả, danh sách kiểm tra, hạn chót và nhắc nhở."
             )
+        case .japanese:
+            UpcomingFeatureView(
+                section: .japanese, phase: 7,
+                message: "Sổ từ vựng cá nhân, tra từ qua Mazii, ôn tập ngắt quãng và mục tiêu JLPT. Luyện viết Kanji theo thứ tự nét ở giai đoạn 8."
+            )
+        case .courses:
+            UpcomingFeatureView(
+                section: .courses, phase: 9,
+                message: "Khoá học tự quản lý và kết nối Google Classroom chỉ đọc: bài tập, hạn nộp, tài liệu và tiến độ."
+            )
         case .settings:
             SettingsView()
         }
     }
 
-    /// Hidden buttons that register ⌘1…⌘6 for hardware keyboards.
+    /// Hidden buttons that register ⌘1…⌘8 for hardware keyboards.
     private var keyboardShortcuts: some View {
         ZStack {
             ForEach(AppSection.allCases) { section in

@@ -52,3 +52,29 @@ Unit tests use in-memory containers or temporary directories; the hosted app its
 
 ### D-17 Placeholder bundle identifier
 `dev.studybloom.StudyBloom` is a placeholder. The owner must change it to something unique to their Apple ID team before signing (README).
+
+## Spec v2.0 (2026-11-28)
+
+### D-18 Adopting spec v2 without rebuilding
+v2 supersedes v1. Existing Phase 1 code is preserved; only v2 deltas that belong to Phase 1 were applied (8-section navigation, Settings rows, privacy wording, strings, tests). Phase 1's gate is still unverified, so no Phase 2–11 code was written (spec §0: build and test each slice before the next).
+
+### D-19 Schema roadmap
+`SchemaV1` stays frozen even though it has never shipped, because the owner may already have built and used it. New entities arrive in the phase that needs them as `SchemaV2…n` with a `MigrationStage` and a migration test (previous-schema store → full plan → records intact). Learning/course records reference subjects/tasks by UUID like V1 (D-05), and their provider identity uniqueness (account + course namespace) is enforced in repositories and with `@Attribute(.unique)` on composite string keys.
+
+### D-20 Mazii is link-out only
+No public, documented Mazii API was confirmed (spec §3 FR-07, §9). StudyBloom will open `https://mazii.net/` in the system browser and offer "copy query"; a query deep link is used only after its format is validated on a real device. No scraping, no private endpoints, no stored Mazii content beyond what the user types. A `MaziiDictionaryProvider` exists only after the owner supplies official API access, terms and a response contract (P1).
+
+### D-21 KanjiVG dataset pipeline
+Stroke data comes from KanjiVG (CC BY-SA 3.0, Ulrich Apel). A reproducible build script (run on a developer machine, not in the app) selects the Japanese variant, validates and orders paths with an allowlisted path-command parser, normalizes coordinates, and writes a versioned data file plus a manifest (source version, checksum, licence, attribution). The derived data file is distributed under CC BY-SA 3.0; the app shows the attribution. Missing characters show an "unavailable" state — strokes are never guessed.
+
+### D-22 Classroom authentication (open, decide at Phase 9)
+Options allowed by the spec: Google Sign-In for iOS SDK, or native `ASWebAuthenticationSession` + PKCE via URLSession. Tentative choice: native PKCE (no third-party dependency, read-only incremental scopes, tokens in Keychain). Revisit if Google's iOS client requirements make the SDK necessary. Either way: no client secret in the app; owner creates the Google Cloud project, enables the Classroom API, configures consent and an iOS OAuth client for the final bundle ID.
+
+### D-23 Assignments reuse Tasks; personal vs remote completion are separate
+Each imported assignment gets at most one `StudyTask`, linked by `AssignmentTaskLink` (unique on both sides). The provider deadline and Classroom submission state live on `Assignment`/`SubmissionSnapshot`; `StudyTask.dueAt/dueLocalDate` remain the user's planned due date (no change to `StudyTask` needed). Remote changes update the provider badge and may *suggest* a Kanban change but never overwrite it. Local Done ≠ submitted. Calendar and Home show the Task, never a second event.
+
+### D-24 Subject deletion must cover learning/course records
+When `Course.subjectId` and `LearningDeck.subjectId` arrive (Phases 7/9), `SubjectRepository.deletionImpact` and `delete(reassigningTo:)` must count and reassign them too, with tests. Tracked in `IMPLEMENTATION_PLAN.md`.
+
+### D-25 Spaced-repetition rule (provisional, finalized and tested in Phase 7)
+Intervals by stage: [1, 3, 7, 14, 30] days, stage index 0…4 (cap 4). Ratings: **Again** → stage 0, card re-queued in the current session and due again next local day; **Hard** → stage unchanged, interval = max(1, half of the stage interval); **Good** → stage + 1; **Easy** → stage + 2 (both capped). Next due = start of the local day (user time zone) that is *interval* days after the review day, so a card is due for that whole day. State is per card and direction. Each review event carries a client-generated UUID; a repeated ID is ignored (rapid double taps). "Word learned" = at least two Good/Easy reviews on different local days. "Streak" = consecutive local days with at least one completed study activity. New-card limit is separate from due reviews. None of this is presented as JLPT proficiency.
